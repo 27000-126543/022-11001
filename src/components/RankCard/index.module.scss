@@ -1,0 +1,164 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  display: flex;
+  align-items: center;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md $spacing-lg;
+  margin-bottom: $spacing-sm;
+  box-shadow: $shadow-card;
+}
+
+.cardTop3 {
+  border: 2rpx solid $color-primary;
+  background: linear-gradient(135deg, #ffffff 0%, #F8F5FF 100%);
+}
+
+.rankBadge {
+  width: 48rpx;
+  height: 48rpx;
+  border-radius: $radius-round;
+  background: $color-bg-hover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-right: $spacing-md;
+}
+
+.rankNum {
+  font-size: $font-size-md;
+  font-weight: $font-weight-bold;
+  color: $color-text-tertiary;
+}
+
+.rankNumTop3 {
+  color: $color-text-white;
+  font-size: $font-size-md;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.storeName {
+  display: block;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.memberCount {
+  display: block;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}
+
+.scores {
+  display: flex;
+  gap: $spacing-md;
+}
+
+.scoreItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scoreValue {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+}
+
+.scoreLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.totalScore {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: $spacing-md;
+  padding-left: $spacing-md;
+  border-left: 1rpx solid $color-divider;
+}
+
+.totalNum {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.totalLabel {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.personalCard {
+  display: flex;
+  align-items: center;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-md $spacing-lg;
+  margin-bottom: $spacing-sm;
+  box-shadow: $shadow-card;
+}
+
+.personalCardTop3 {
+  border: 2rpx solid $color-primary;
+  background: linear-gradient(135deg, #ffffff 0%, #F8F5FF 100%);
+}
+
+.avatar {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: $radius-round;
+  flex-shrink: 0;
+  margin-right: $spacing-md;
+}
+
+.consultantName {
+  display: block;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.storeNameSmall {
+  display: block;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}
+
+.stats {
+  display: flex;
+  gap: $spacing-sm;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.streak {
+  background: $color-tag-purple-bg;
+  color: $color-primary;
+  font-size: $font-size-xs;
+  padding: 4rpx $spacing-sm;
+  border-radius: $radius-round;
+  white-space: nowrap;
+}
+
+.excellent {
+  background: $color-tag-pink-bg;
+  color: $color-accent;
+  font-size: $font-size-xs;
+  padding: 4rpx $spacing-sm;
+  border-radius: $radius-round;
+  white-space: nowrap;
+}

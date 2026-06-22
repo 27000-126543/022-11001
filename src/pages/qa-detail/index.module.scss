@@ -1,0 +1,179 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.scrollView {
+  height: 100vh;
+}
+
+.questionCard {
+  background: $color-bg-card;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+}
+
+.tagRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+}
+
+.statusTag {
+  padding: 4rpx $spacing-sm;
+  border-radius: $radius-xs;
+}
+
+.resolved {
+  background: $color-tag-green-bg;
+}
+
+.pending {
+  background: $color-tag-orange-bg;
+}
+
+.resolvedText {
+  font-size: $font-size-xs;
+  color: $color-success;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.pendingText {
+  font-size: $font-size-xs;
+  color: $color-warning;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.categoryTag {
+  background: $color-tag-purple-bg;
+  padding: 4rpx $spacing-sm;
+  border-radius: $radius-xs;
+}
+
+.categoryText {
+  font-size: $font-size-xs;
+  color: $color-primary;
+  white-space: nowrap;
+}
+
+.questionContent {
+  display: block;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  line-height: $line-height-loose;
+  margin-bottom: $spacing-md;
+}
+
+.questionMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.anonymous {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.time {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.answersSection {
+  padding: $spacing-lg;
+}
+
+.sectionTitle {
+  display: block;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+}
+
+.answerCard {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.recommended {
+  border: 2rpx solid $color-accent;
+}
+
+.recommendBanner {
+  background: $color-tag-pink-bg;
+  padding: 4rpx $spacing-sm;
+  border-radius: $radius-xs;
+  display: inline-flex;
+  margin-bottom: $spacing-sm;
+}
+
+.recommendText {
+  font-size: $font-size-xs;
+  color: $color-accent;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.answerHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+}
+
+.answerName {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.answerTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.answerContent {
+  display: block;
+  font-size: $font-size-md;
+  color: $color-text-secondary;
+  line-height: $line-height-loose;
+  margin-bottom: $spacing-md;
+}
+
+.answerFooter {
+  display: flex;
+  align-items: center;
+}
+
+.likeBtn {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 8rpx $spacing-sm;
+  border-radius: $radius-round;
+}
+
+.likeIcon {
+  font-size: $font-size-lg;
+  color: $color-text-tertiary;
+}
+
+.likeCount {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.bottomSpacer {
+  height: 60rpx;
+}

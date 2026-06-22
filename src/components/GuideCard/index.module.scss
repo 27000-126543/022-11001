@@ -1,0 +1,143 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-sm;
+}
+
+.tag {
+  padding: 4rpx $spacing-sm;
+  border-radius: $radius-xs;
+}
+
+.tagHot {
+  background: $color-tag-pink-bg;
+}
+
+.tagLimit {
+  background: $color-tag-orange-bg;
+}
+
+.tagNew {
+  background: $color-tag-green-bg;
+}
+
+.tagSurgery {
+  background: $color-tag-purple-bg;
+}
+
+.tagStudent {
+  background: $color-tag-purple-bg;
+}
+
+.tagText {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+  white-space: nowrap;
+}
+
+.tagHot .tagText {
+  color: $color-accent;
+}
+
+.tagLimit .tagText {
+  color: $color-warning;
+}
+
+.tagNew .tagText {
+  color: $color-success;
+}
+
+.tagSurgery .tagText,
+.tagStudent .tagText {
+  color: $color-primary;
+}
+
+.validPeriod {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.title {
+  display: block;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  margin-bottom: $spacing-md;
+  @include text-ellipsis-multi(2);
+}
+
+.detail {
+  padding: $spacing-md 0;
+  border-top: 1rpx solid $color-divider;
+}
+
+.section {
+  margin-bottom: $spacing-md;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sectionTitle {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  margin-bottom: $spacing-xs;
+}
+
+.sectionContent {
+  display: block;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-loose;
+}
+
+.listItem {
+  display: block;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-loose;
+  padding-left: $spacing-sm;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: $spacing-sm;
+  border-top: 1rpx solid $color-divider;
+}
+
+.updateTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.expandBtn {
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.expandText {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}

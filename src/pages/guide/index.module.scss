@@ -1,0 +1,88 @@
+@use '@/styles/variables.scss' as *;
+
+.container {
+  min-height: 100vh;
+  background: $color-bg-page;
+}
+
+.scrollView {
+  height: 100vh;
+}
+
+.header {
+  padding: $spacing-lg $spacing-lg $spacing-md;
+  background: linear-gradient(180deg, $color-primary 0%, $color-bg-page 100%);
+}
+
+.pageTitle {
+  display: block;
+  font-size: $font-size-xxl;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+}
+
+.tabBar {
+  display: flex;
+  margin: 0 $spacing-lg $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-button;
+  padding: 6rpx;
+  box-shadow: $shadow-card;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 16rpx 0;
+  border-radius: $radius-button;
+  transition: all $transition-base;
+}
+
+.tabActive {
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+}
+
+.tabText {
+  font-size: $font-size-md;
+  color: $color-text-tertiary;
+  white-space: nowrap;
+}
+
+.tabTextActive {
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+}
+
+.content {
+  padding: 0 $spacing-lg;
+}
+
+.tipBanner {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  background: $color-bg-card;
+  border-radius: $radius-md;
+  padding: $spacing-md $spacing-lg;
+  margin-bottom: $spacing-md;
+  box-shadow: $shadow-card;
+}
+
+.tipIcon {
+  font-size: $font-size-lg;
+}
+
+.tipText {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.guideSection {
+}
+
+.qaSection {
+}
+
+.bottomSpacer {
+  height: 120rpx;
+}

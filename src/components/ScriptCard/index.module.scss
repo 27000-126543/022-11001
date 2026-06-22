@@ -1,0 +1,166 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  padding: $spacing-lg;
+  box-shadow: $shadow-card;
+  margin-bottom: $spacing-md;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm;
+  margin-bottom: $spacing-md;
+}
+
+.avatar {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: $radius-round;
+  flex-shrink: 0;
+}
+
+.userInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  display: block;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.time {
+  display: block;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+  margin-top: 4rpx;
+}
+
+.recommendTag {
+  background: $color-tag-pink-bg;
+  border-radius: $radius-xs;
+  padding: 4rpx $spacing-sm;
+  flex-shrink: 0;
+}
+
+.recommendText {
+  color: $color-accent;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
+
+.typeTag {
+  background: $color-tag-purple-bg;
+  border-radius: $radius-xs;
+  padding: 4rpx $spacing-sm;
+  flex-shrink: 0;
+}
+
+.typeText {
+  color: $color-primary;
+  font-size: $font-size-xs;
+  white-space: nowrap;
+}
+
+.preview {
+  margin-bottom: $spacing-md;
+}
+
+.previewText {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+  @include text-ellipsis-multi(2);
+}
+
+.sections {
+  margin-bottom: $spacing-md;
+}
+
+.section {
+  padding: $spacing-sm 0;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: $spacing-xs;
+  margin-bottom: $spacing-xs;
+}
+
+.sectionDot {
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: $radius-round;
+  flex-shrink: 0;
+}
+
+.sectionLabel {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.sectionContent {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-loose;
+  padding-left: $spacing-lg;
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.likeBtn {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  padding: 8rpx $spacing-sm;
+  border-radius: $radius-round;
+  transition: all $transition-base;
+
+  &:active {
+    background: $color-bg-hover;
+  }
+}
+
+.likeIcon {
+  font-size: $font-size-lg;
+  color: $color-text-tertiary;
+}
+
+.likeCount {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.expandBtn {
+  padding: 8rpx $spacing-sm;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.expandText {
+  font-size: $font-size-sm;
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+}
